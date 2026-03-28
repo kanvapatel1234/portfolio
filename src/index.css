@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .text-glow {
+    text-shadow:
+      0 0 5px blueviolet,  
+      0 0 8px navy,
+      0 0 8px palevioletred, 
+      0 0 8px blue; 
+
+
+  }
+}
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}

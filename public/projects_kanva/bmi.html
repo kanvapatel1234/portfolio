@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bmi calculator</title>
+</head>
+<style>
+    body{
+        display: flex;
+        justify-content: center;
+
+    }
+    h2{
+        display: flex;
+        justify-content: center;
+        font-weight: bolder;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 30px;
+        color: aquamarine
+    }
+        #container{
+         height: 440px;
+         width: 550px;
+         border:2px solid black;
+         background-color: black;
+         margin-top: 101px;
+         border-radius:4%;
+        
+        
+
+    }
+    #h{
+        margin-top:30px
+    }
+    #h,#w{
+        height: 40px;
+        width: 240px;
+        margin-left: 105px;
+        border-radius: 7px;
+        border:2px solid black;
+    }
+    #w{
+        margin-top:25px;
+    }
+    #weight{
+        margin-top:25px;
+        
+    }
+    #height,#weight{
+        height: 40px;
+        width: 80px;
+        border-radius: 7px;
+        border:2px solid black;
+        font-size: 16px;
+        background-color: burlywood;
+        
+    }
+    option{
+        font-size: 14px;
+        background-color: aliceblue;
+    }
+    #butt{
+        margin-top: 20px;
+        margin-left: 110px;
+        height: 45px;
+        width: 325px;
+        border-radius: 7px;
+        border:2px solid black;
+        font-size: 20px;
+        color: aliceblue;
+        background-color: blueviolet;
+        font-family: 'Times New Roman', Times, serif;
+        font-weight: 450;
+
+    }
+#conc{
+  position: absolute;
+  top: 63.5%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+    #bmi{
+           font-size: 20px;
+           font-family:Verdana, Geneva, Tahoma, sans-serif;
+           font-weight: 400;
+           color: beige;
+    }
+    #res{
+         font-size: 20px;
+         font-family:Verdana, Geneva, Tahoma, sans-serif ;
+         font-weight: 400;
+         color: beige;
+    }    
+</style>
+<body>
+    <div id="container">
+        <h2>bmi calculator</h2>
+    <input id="h" type="text" placeholder="enter height">
+    <select id="height">
+        <option value="inches">inch</option>
+        <option value="cm">cm</option>
+    </select>
+    <br>
+    <input id="w" type="text" placeholder="enter weight">
+    <select id="weight">
+        <option value="pounds">pounds</option>
+        <option value="kg">kg</option>
+    </select>
+    <br>
+    <button id="butt">calculate</button>
+    <div id="conc">
+            <p id="bmi">BMI-25</p>
+    <div id="res">normal</div>
+    </div>
+
+    
+    </div>
+    
+    <script src="bmi.js"></script>
+</body>
+</html>
